@@ -15,17 +15,16 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    text-decoration: none;
+    padding: 10px;
 }
 footer{
     background-color: rgb(31, 31, 59);
-    text-align: center;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: center;
 }
 
 .hero{
-    width: 100%;
     height: auto;
     text-align: center;
     background-image: linear-gradient(50deg, rgb(100, 100, 199) 30%, rgb(161, 161, 206));
@@ -54,7 +53,7 @@ span{
     border-radius: 90px;
     color: white;
 }
-.IA{
+.AI{
     height: 40px;
 }
 .sectionContato{
@@ -72,4 +71,35 @@ form{
     border-radius: 15px;
     margin: 20px;
     padding: 15px;
+}
+
+@media (max-width: 768px){
+    
+    body{
+        text-align: center;
+    }
+    header{
+    background-color: rgb(100, 100, 199);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+}
+h1{
+    font-size: medium;
+}
+
+.hero{
+    padding: 20px;
+}
+
+.card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
 }
